@@ -64,7 +64,8 @@
   top: 0;
   right: -100%;
   width: 100%;
-  height: 100vh;
+  height: 100vh; /* fallback for the dvh below */
+  height: 100dvh; /* correctly shows the bottom of the menu even if there is a dynamic bottom toolbar like on Firefox for Android */
   background-color: var(--color-off-white-50);
   overflow-y: auto;
   transition: right 0.3s ease-in-out;
